@@ -1,0 +1,17 @@
+{
+  "name": "암사 워터슬라이드",
+  "short_name": "암사 슬라이드",
+  "description": "5코스 30개 워터슬라이드를 타고 내려오는 3D 게임",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#7fd3ff",
+  "theme_color": "#3b1a7a",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
